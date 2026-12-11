@@ -578,7 +578,7 @@ PRODUCTS.forEach(p=>{p.stock=p.stock||Object.fromEntries(p.sizes.map(s=>[s,1]));
 let sold={};try{sold=JSON.parse(localStorage.getItem("kmby-sold")||"{}")}catch(e){}
 /* ===== LIVE STOCK + ACCOUNTS (Supabase) =====
    Paste your Project URL and publishable (anon) key between the quotes. Leave SB_URL "" to run without it. */
-const SB_URL="doepgsbuqiuyfcstvhyj",SB_KEY="sb_publishable_U72x6iUvEmJQn7p3zPPxHw_5rIS796N";
+const SB_URL="https://doepgsbuqiuyfcstvhyj.supabase.co",SB_KEY="sb_publishable_U72x6iUvEmJQn7p3zPPxHw_5rIS796N";
 const LIVE=!!SB_URL;let claimed=new Set();
 let SES=null,SBST=null,SRV=false;try{SES=JSON.parse(localStorage.getItem("kmby-sb")||"null")}catch(e){}
 const saveSes=x=>{SES=x;try{x?localStorage.setItem("kmby-sb",JSON.stringify(x)):localStorage.removeItem("kmby-sb")}catch(e){}};
